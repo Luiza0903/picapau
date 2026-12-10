@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Um cantinho para conhecer o Pica-Pau e seus amigos.">
+<title>Mundo do Pica-Pau</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+ <span class="tag">GALERIA DE PERSONAGENS</span>
+ <h1>Mundo do Pica-Pau</h1><p>Um cantinho para conhecer o Pica-Pau e seus amigos.</p>
+ <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Pesquisar personagem..." aria-label="Pesquisar personagem"></label>
+</header>
+<main>
+ <div class="section-head"><div><span class="mini">DESCUBRA</span><h2>Personagens</h2></div><span id="status" class="status">Carregando informações...</span></div>
+ <section id="grid" class="grid" aria-live="polite"></section>
+ <section class="about"><h2>Sobre este projeto</h2><p>Este site consulta uma API pública para buscar resumos e imagens dos personagens. As informações podem variar conforme o conteúdo disponível na Wikipédia.</p><p class="source">Fonte de dados: <a href="https://en.wikipedia.org/" target="_blank" rel="noreferrer">Wikipédia</a> — <a href="https://en.wikipedia.org/api/rest_v1/" target="_blank" rel="noreferrer">MediaWiki REST API</a>.</p></section>
+</main>
+<footer>Projeto educativo • HTML, CSS, JavaScript e consumo de API</footer>
+<script>window.CHARACTERS=[{"title": "Woody Woodpecker", "name": "Pica-Pau", "role": "O pássaro mais travesso da floresta.", "fallback": "Personagem principal da série animada criada por Walter Lantz."}, {"title": "Winnie Woodpecker", "name": "Pé de Pano / Winnie", "role": "Uma das personagens do universo do Pica-Pau.", "fallback": "Personagem que aparece em diferentes produções do universo do Pica-Pau."}, {"title": "Buzz Buzzard", "name": "Zeca Urubu", "role": "Um dos conhecidos rivais do Pica-Pau.", "fallback": "Personagem recorrente das histórias do Pica-Pau."}, {"title": "Wally Walrus", "name": "Leôncio", "role": "A morsa que costuma se envolver nas confusões do Pica-Pau.", "fallback": "Personagem do universo de desenhos do Pica-Pau."}];</script><script src="script.js"></script>
+</body></html>
